@@ -1,0 +1,23 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "yourname.stargiver",
+	"name": "Star Giver",
+	"developer": "yourname",
+	"description": "Adds a button to the main menu that gives you stars.",
+	"settings": {
+		"amount": {
+			"type": "int",
+			"name": "Stars per click",
+			"default": 1000,
+			"min": 1,
+			"max": 100000000
+		}
+	}
+}
